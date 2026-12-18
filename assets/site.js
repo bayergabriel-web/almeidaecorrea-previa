@@ -1,5 +1,8 @@
 /* Almeida e Corrêa · scripts do site */
 {
+/* abrir sempre no início da página (sem restaurar a rolagem anterior), salvo links com #âncora */
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+if (!location.hash) { window.scrollTo(0, 0); addEventListener('pageshow', () => { if (!location.hash) window.scrollTo(0, 0); }); }
 const $ = i => document.getElementById(i);
 const home = document.body.classList.contains('home');
 const reduce = false; /* o movimento faz parte do design; mantido mesmo com "reduzir animações" */
