@@ -112,7 +112,7 @@ const talk = document.querySelector('.talk');
 const onScroll = () => {
   if (ck && scrollY > 300) ck.classList.add('show');
   if (home) {
-    talk && talk.classList.toggle('hid', innerWidth <= 900 && scrollY < hero.offsetHeight * .6);
+    talk && talk.classList.toggle('hid', scrollY < hero.offsetHeight * .6);
     bar.classList.toggle('on', scrollY > hero.offsetHeight - 80);
     const y = Math.min(scrollY, hero.offsetHeight);
     sw.style.transform = `translateY(${y * .45}px)`;

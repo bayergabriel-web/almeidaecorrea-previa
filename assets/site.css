@@ -370,3 +370,6 @@ body.interna footer{margin-top:0}
 .mk.bo{left:56%!important;top:calc(100% - 110px)!important}
 .ocean{right:20px;bottom:24px;font-size:17px}
 }
+
+/* botão do WhatsApp aparece depois do topo também no computador */
+.talk{transition:opacity .4s,transform .4s}.talk.hid{opacity:0;transform:translateY(20px);pointer-events:none}
