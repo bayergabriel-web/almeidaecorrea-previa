@@ -43,7 +43,7 @@ if (home) {
   const go = i => { sl[cur].classList.remove('on'); dots[cur].classList.remove('on'); cur = (i + sl.length) % sl.length; sl[cur].classList.add('on'); dots[cur].classList.add('on'); run(); };
   const run = () => { const p = $('prog'); p.classList.remove('run'); void p.offsetWidth; clearTimeout(timer); if (paused || reduce) return; p.classList.add('run'); timer = setTimeout(() => go(cur + 1), 5500); };
   dots.forEach((d, i) => d.addEventListener('click', () => go(i)));
-  $('pause').addEventListener('click', e => { paused = !paused; e.currentTarget.classList.toggle('off', paused); e.currentTarget.setAttribute('aria-label', paused ? 'Continuar imagens' : 'Pausar imagens'); run(); });
+  $('pause') && $('pause').addEventListener('click', e => { paused = !paused; e.currentTarget.classList.toggle('off', paused); e.currentTarget.setAttribute('aria-label', paused ? 'Continuar imagens' : 'Pausar imagens'); run(); });
   run();
 
   /* abas */
